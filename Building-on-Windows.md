@@ -6,7 +6,7 @@ Drafter officially supports **Microsoft Visual C++ 2012** or higher.
 2. [Install Python 2.7](http://www.anthonydebarros.com/2011/10/15/setting-up-python-in-windows-7/)
 3. [Install Git](http://windows.github.com)
 4. Clone `apiaryio/drafter` recursively using GitHub client or `git clone --recursive` in the Git Shell
-5. Open `Command Prompt` and change directory (`cd`) to Snow Crash e.g.:
+5. Open `Command Prompt` and change directory (`cd`) to Drafter e.g.:
 
         > z:
         > cd Apiary\drafter
